@@ -18,8 +18,7 @@ permalink: /talks.html
 </div>
 <div class="row" style="margin-bottom: 75px">
     <div class="col-12">
-        <div id="vertical-timeline"
-             class="vertical-container light-timeline center-orientation">
+        <div class="vertical-timeline vertical-container light-timeline center-orientation">
             {% for talk in site.data.talks %}
                 {% assign loopindex = forloop.index | modulo: 2 %}
                 <div class="vertical-timeline-block">
@@ -70,8 +69,7 @@ permalink: /talks.html
 </div>
 <div class="row" style="margin-bottom: 75px">
     <div class="col-12">
-        <div id="vertical-timeline"
-             class="vertical-container light-timeline center-orientation">
+        <div class="vertical-timeline vertical-container light-timeline center-orientation">
             {% for workshop in site.data.workshops %}
                 {% assign loopindex = forloop.index | modulo: 2 %}
                 <div class="vertical-timeline-block">

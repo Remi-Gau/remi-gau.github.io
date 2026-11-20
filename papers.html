@@ -18,8 +18,7 @@ permalink: /papers.html
 </div>
 <div class="row" style="margin-bottom: 75px">
     <div class="col-12">
-        <div id="vertical-timeline"
-             class="vertical-container light-timeline center-orientation">
+        <div class="vertical-timeline vertical-container light-timeline center-orientation">
             {% for paper in site.data.papers %}
                 {% assign loopindex = forloop.index | modulo: 2 %}
                 <div class="vertical-timeline-block">
@@ -89,8 +88,7 @@ permalink: /papers.html
 </div>
 <div class="row" style="margin-bottom: 75px">
     <div class="col-12">
-        <div id="vertical-timeline"
-             class="vertical-container light-timeline center-orientation">
+        <div class="vertical-timeline vertical-container light-timeline center-orientation">
             {% for preprint in site.data.preprints %}
                 {% assign loopindex = forloop.index | modulo: 2 %}
                 <div class="vertical-timeline-block">

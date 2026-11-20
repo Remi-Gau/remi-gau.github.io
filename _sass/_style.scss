@@ -966,7 +966,7 @@ label.error {
   }
 }
 
-#vertical-timeline {
+.vertical-timeline {
   position: relative;
   padding: 0;
   margin-top: 2em;
@@ -986,12 +986,12 @@ label.error {
   float: right;
 }
 
-#vertical-timeline.light-timeline:before {
+.vertical-timeline.light-timeline:before {
   background: #e7eaec;
 }
 
 @media only screen and (min-width: 1170px) {
-  #vertical-timeline.center-orientation {
+  .vertical-timeline.center-orientation {
     margin-top: 3em;
     margin-bottom: 3em;
     &:before {
